@@ -1,0 +1,19 @@
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+
+### Java ###
+*.class
+*.jar
+*.war
+*.ear
+
+### Arquivos temporários e logs ###
+*.log
+*.tmp
+*.temp
+
+### Sistema operacional ###
+.DS_Store
+Thumbs.db
