@@ -29,9 +29,17 @@ public class CadastroAluno {
 
             // adicionar as notas
 
+            aluno.adicionarNotas(scanner);
+
             // armazenar o aluno no array
             alunos[i] = aluno;
         }
-        System.out.println(alunos[0].getNome());
+        // Exibir os resultados
+        System.out.println("Resultado dos alunos: ");
+        for (Aluno aluno : alunos) {
+            aluno.exibirResultado();
+            System.out.println();
+        }
+        scanner.close();
     }
 }
